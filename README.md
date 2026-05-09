@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hey, it's me Prabhat, your local nerd  
+A tech enthusiast and aspiring AI/ML developer from Nepal 🇳🇵.
+
+
+🌱 I’m currently learning AI / Machine Learning
+
+Email: ps7188345@gmail.com
